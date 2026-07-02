@@ -22,6 +22,7 @@ It serves the contents of a local `public/` directory, enables directory listing
 The container listens on port `80`, and the service is exposed on port `8080` on the host.
 
 Your local `./public` folder is mounted into the container at `/usr/share/nginx/html`, so anything placed in `public/` becomes available in the browser.
+The container name is `nginx-file-share`.
 
 ## Requirements
 

@@ -1,7 +1,7 @@
 services:
   nginx-files:
     image: nginx:alpine
-    container_name: nginx-files
+    container_name: nginx-file-share
     restart: unless-stopped
 
     ports:
