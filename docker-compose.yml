@@ -5,7 +5,7 @@ services:
     restart: unless-stopped
 
     ports:
-      - "4002:80"
+      - "8080:80"
 
     volumes:
       - ./public:/usr/share/nginx/html:ro
